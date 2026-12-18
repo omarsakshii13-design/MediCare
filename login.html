@@ -16,7 +16,7 @@
     integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
         
-        <script src="js/script.js"></script>
+        <script src="js/script.js" defer></script>
         <script src="js/bootstrap.bundle.js"></script>
         
         
@@ -94,7 +94,7 @@
                         <div class="card p-4 rounded-4 border-0"
                             style="background-image: url('images/wave.jpg'); background-repeat:no-repeat; background-size:cover;">
 
-                            <form action="" method="post">
+                            <form id="loginForm">
                                 <div class="text-center">
                                     <img src="images/user.jpg" alt="" height="100%" width="100%" srcset=""
                                         class="rounded-4">
@@ -116,13 +116,13 @@
                                     </label>
                                 </div>
                                 <div class="form-floating mt-2 fw-semibold">
-                                    <input type="text" name="userid" class="form-control" id="n"
-                                        placeholder="Enter user Id">
-                                    <label for="n">Enter user id</label>
+                                    <input type="email" name="userid" class="form-control" id="userid" 
+                                        placeholder="Enter your email address" required>
+                                    <label for="userid"> Enter email address</label>
                                 </div>
                                 <div class="form-floating mt-2 fw-semibold">
                                     <input type="password" name="password" id="pass" class="form-control"
-                                        placeholder="Enter user password">
+                                        placeholder="Enter user password" required>
                                     <label for="pass">Enter User Password</label>
                                 </div>
                                 <div class="form-floating mt-4 text-center ">
@@ -131,6 +131,7 @@
                                 </div>
                                 <span  style="font-size: 80%;"><a href="register.html" class="text-dark" style="text-decoration: none;">new user? Click for Registration</a></span>
                             </form>
+                            <p id="loginMessage" class="mt-2"></p>
                         </div>
                     </div>
                 </div>

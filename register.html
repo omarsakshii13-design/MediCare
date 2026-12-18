@@ -16,7 +16,7 @@
     integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
         
-        <script src="js/script.js"></script>
+        <script src="js/script.js" defer></script>
         <script src="js/bootstrap.bundle.js"></script>
         
         
@@ -85,111 +85,84 @@
         <!-- Header ends -->
 
 
-        <!-- Login window starts -->
-        <div class="row p-5 mt-4 mb-3 "
-            style="background-image: url('images/wave2.jpg'); background-repeat:no-repeat; background-size:cover;">
-            <div class="col-sm-5 p-3 ps-1">
-                <div class="row  ">
-                    <div class="col-md-9 mx-auto">
-                        <div class="card p-4 rounded-4 border-0"
-                            style="background-image: url('images/wave.jpg'); background-repeat:no-repeat; background-size:cover;">
+        
+<!-- Registration Window Starts -->
 
-                            <form action="" method="post">
-                                <div class="text-center">
-                                    <img src="images/user.jpg" alt="" height="100%" width="100%" srcset=""
-                                        class="rounded-4">
-                                </div>
-                                <h2 class="text-center fw-normal my-2 py-2">Welcome User</h2>
+<div class="row p-5 mt-4 mb-3"
+    style="background-image: url('images/wave2.jpg'); background-repeat:no-repeat; background-size:cover;">
 
-                                <!-- <div class="alert alert-danger" role="alert"></div> -->
+    <div class="col-md-6 mx-auto">
 
-                                <div class="form-floating mt-2">
-                                    <select name="usertype" id="utype" class="form-select text-center fw-semibold"
-                                        required>
-                                        <option class="fw-semibold" value="">--Select Usertype --</option>
-                                        <option class="fw-semibold" value="patient">Patient</option>
-                                        <option class="fw-semibold" value="doctor">Doctor</option>
-                                        <option class="fw-semibold" value="admin">Admin</option>
-                                    </select>
-                                    <label for="utype" class="fw-semibold">
-                                        Select usertype
-                                    </label>
-                                </div>
-                                <div class="form-floating mt-2 fw-semibold">
-                                    <input type="text" name="userid" class="form-control" id="n"
-                                        placeholder="">
-                                    <label for="n">Enter user id</label>
-                                </div>
-                                <div class="form-floating mt-2 fw-semibold">
-                                    <input type="password" name="password" id="pass" class="form-control"
-                                        placeholder="Enter user password">
-                                    <label for="pass">Enter User Password</label>
-                                </div>
-                                <div class="form-floating mt-4 text-center ">
-                                    <input type="submit" value="Login"
-                                        class="w-100 btn btn-outline-primary fw-semibold">
-                                </div>
-                                <span  style="font-size: 80%;"><a href="register.html" class="text-dark" style="text-decoration: none;">new user? Click for Registration</a></span>
-                            </form>
-                        </div>
-                    </div>
+        <div class="card p-4 rounded-4 border-0"
+            style="background-image: url('images/wave.jpg'); background-repeat:no-repeat; background-size:cover;">
+
+            <h2 class="text-center fw-bold mb-3">Create Your Account</h2>
+
+            <form id="registerForm">
+
+                <div class="form-floating mt-3">
+                    <input type="text" name="full_name" id="full_name"
+                        class="form-control" placeholder="Full Name" required>
+                    <label for="full_name">Full Name</label>
                 </div>
-            </div>
-            <div class="col-sm-7 p-5">
-                <h5 class="text-center" style="padding-top:50px; padding-right:20px;">Welcome to</h5>
-                <h3 class="mt-2 text-center fw-bold">MEDICARE - SMART HOSPITAL MANAGEMENT SYSTEM</h3>
-                <h5 class="text-center mt-1">We aim to provide the best healthcare <br>
-                    with the motto
-                </h5>
-                <h3 class="text-center"><b>"Connecting Technology with Health"</b></h3>
 
-                <h6 class="text-center text-secondary mt-4">This system is designed so that each unit
+                <div class="form-floating mt-3">
+                    <input type="email" name="email" id="registerEmail"
+                        class="form-control" placeholder="Email Address" required>
+                    <label for="registerEmail">Email Address</label>
+                </div>
 
-                    will get the relevant information and features within a click.
-                    Thus making it easy and simpler for each unit to get access to every single thing of the Health
-                    Center.
+                <div class="form-floating mt-3">
+                    <input type="tel" name="phone" id="phone"
+                        class="form-control" placeholder="Phone Number">
+                    <label for="phone">Phone Number</label>
+                </div>
 
-                </h6>
+                <div class="form-floating mt-3">
+                    <input type="password" name="password" id="registerPassword"
+                        class="form-control" placeholder="Password"
+                        minlength="8" required>
+                    <label for="registerPassword">Password (minimum 8 characters)</label>
+                </div>
 
+                <div class="form-floating mt-3">
+                    <input type="password" id="confirmPassword"
+                        class="form-control" placeholder="Confirm Password" required>
+                    <label for="confirmPassword">Confirm Password</label>
+                </div>
 
-            </div>
+                <div class="form-floating mt-3">
+                    <select name="role" id="registerRole"
+                        class="form-select" required>
+                        <option value="">Select User Type</option>
+                        <option value="patient">Patient</option>
+                        <option value="doctor">Doctor</option>
+                    </select>
+                    <label for="registerRole">Register As</label>
+                </div>
+
+                <div class="mt-4">
+                    <button type="submit"
+                        class="btn btn-outline-primary w-100 fw-semibold">
+                        Register
+                    </button>
+                </div>
+
+                <p id="registerMessage" class="mt-3"></p>
+
+                <p class="text-center mt-2">
+                    Already have an account?
+                    <a href="login.html">Login here</a>
+                </p>
+
+            </form>
 
         </div>
-        <!-- Register Window starts -->
-
-<!-- Register Window Starts -->
- <div class="row">
-    <div class="col-sm-12">
-        <h5 class="text-center">Registration Form</h5>
-        <form action="">
-            <table>
-                <tr class="form-floating">
-                    <td>
-                        <label for="firstname">FirstName</label>
-                    <br>
-                    <input type="text" name="firstname" id="firstname" class="form-control" placeholder="Enter firstname">
-                    </td>
-                    <td>
-                        <label for="lastname">LastName</label>
-                    <br>
-                    <input type="text" name="lastname" id="lastname" class="form-control" placeholder="Enter lastname">
-                    </td>
-                </tr>
-                <tr>
-                    <td>
-                        
-                    </td>
-                </tr>
-            </table>
-            <div class="form-floating">
-                <label for="fname">First Name </label> <br>
-                <input type="text" name="fname" id="fname" class="form-control">
-            </div>
-        </form>
-        
     </div>
- </div>
-<!-- Register Window Ends -->
+</div>
+
+<!-- Registration Window Ends -->
+
 
         <!-- About us section ends -->
 

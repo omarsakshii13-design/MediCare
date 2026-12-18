@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Dashboard | MediCare</title>
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            background: #f4f7fb;
+        }
+
+        .dashboard-container {
+            padding: 40px 20px;
+        }
+
+        .dashboard-header {
+            background: #087f8c;
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+        }
+
+        .dashboard-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+            height: 100%;
+        }
+
+        .dashboard-card h4 {
+            color: #087f8c;
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            margin: 30px 0 20px;
+            color: #087f8c;
+        }
+
+        .btn-medicare {
+            background: #087f8c;
+            color: white;
+        }
+
+        .btn-medicare:hover {
+            background: #066873;
+            color: white;
+        }
+    </style>
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container dashboard-container">
+
+        <!-- Dashboard Header -->
+        <div class="dashboard-header">
+            <h2>Patient Dashboard</h2>
+            <p id="patientWelcome">Welcome to MediCare!</p>
+            <button id="logoutBtn" class="btn btn-light">
+                Logout
+            </button>
+        </div>
+
+        <!-- Dashboard Cards -->
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="dashboard-card">
+                    <h4>Find Doctors</h4>
+                    <p>View the doctors available at MediCare.</p>
+                    <button class="btn btn-medicare"
+                            onclick="showSection('doctorsSection')">
+                        View Doctors
+                    </button>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="dashboard-card">
+                    <h4>Book Appointment</h4>
+                    <p>Schedule an appointment with a doctor.</p>
+                    <button class="btn btn-medicare"
+                            onclick="showSection('bookingSection')">
+                        Book Now
+                    </button>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="dashboard-card">
+                    <h4>My Appointments</h4>
+                    <p>View your appointment history and status.</p>
+                    <button class="btn btn-medicare"
+                            onclick="showSection('appointmentsSection')">
+                        View Appointments
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Doctors Section -->
+        <section id="doctorsSection" hidden>
+            <h3 class="section-title">Available Doctors</h3>
+            <div id="doctorsList" class="row g-3"></div>
+        </section>
+
+        <!-- Booking Section -->
+        <section id="bookingSection" hidden>
+            <h3 class="section-title">Book an Appointment</h3>
+
+            <div class="dashboard-card">
+                <form id="appointmentForm">
+
+                    <div class="mb-3">
+                        <label class="form-label">Select Doctor</label>
+                        <select id="doctorSelect" class="form-control" required>
+                            <option value="">Choose a doctor</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Appointment Date</label>
+                        <input type="date" id="appointmentDate"
+                               class="form-control" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Appointment Time</label>
+                        <input type="time" id="appointmentTime"
+                               class="form-control" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Reason for Appointment</label>
+                        <textarea id="appointmentReason"
+                                  class="form-control"
+                                  rows="3" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-medicare">
+                        Submit Appointment
+                    </button>
+
+                    <p id="appointmentMessage" class="mt-3"></p>
+
+                </form>
+            </div>
+        </section>
+
+        <!-- Appointments Section -->
+        <section id="appointmentsSection" hidden>
+            <h3 class="section-title">My Appointments</h3>
+
+            <div class="dashboard-card">
+                <div class="table-responsive">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Reason</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="appointmentsList">
+                            <tr>
+                                <td colspan="4">
+                                    No appointments loaded yet.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        function showSection(sectionId) {
+            const sections = [
+                "doctorsSection",
+                "bookingSection",
+                "appointmentsSection"
+            ];
+
+            sections.forEach(function(id) {
+                document.getElementById(id).hidden = true;
+            });
+
+            document.getElementById(sectionId).hidden = false;
+        }
+    </script>
+
+</body>
+</html>
