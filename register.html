@@ -1,0 +1,312 @@
+<!-- Login page -->
+
+<!-- This is the index page. -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    
+    <!-- Linking font-awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        
+        <script src="js/script.js"></script>
+        <script src="js/bootstrap.bundle.js"></script>
+        
+        
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    </head>
+    
+    <body>
+    <!-- Body starts -->
+    <div class="container-fluid">
+        <!-- Header stars -->
+        <div class="row" id="header">
+            <div class="col-md-6 ">
+                <div class="row">
+                    <div class="col-sm-5">
+                        <img class="m-2 p-0" src="images/medicare-removebg-preview-neew.png" alt="" srcset=""
+                            height="min-content" width="max-content" id="logo">
+
+                    </div>
+                    <div class="col-sm-7 text-center my-auto fw-bold fs-3 ">
+                        <span id="headerText" style="width:fit-content;">
+                            MEDICARE : <br> SMART HOSPITAL
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!--Nav bar begins  -->
+            <div class="col-md-6 p-0 border-start border-success border-2 ">
+                <br>
+                <nav class="navbar navbar-expand-lg ">
+                    <div class="container-fluid" id="nav">
+                        <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                            aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNav">
+                            <ul class="navbar-nav" style="align-items: center; background-color:unset;">
+                                <li class="nav-item navbarNavul">
+                                    <a class="nav-link active fw-bold   " aria-current="page" href="home.html">Home</a>
+                                </li>
+                                <li class="nav-item ms-1 navbarNavul">
+                                    <a class="nav-link fw-semibold" aria-current="page" href="#">Book Appointment</a>
+                                </li>
+                                <li class="nav-item ms-1 navbarNavul">
+                                    <a class="nav-link fw-semibold" href="aboutUs.html">About us</a>
+                                </li>
+                                <li class="nav-item ms-1 navbarNavul">
+                                    <a class="nav-link fw-semibold" href="feedback.html">Feedback</a>
+                                </li>
+                                <li class="nav-item ms-1">
+                                    <a class="nav-link rounded-pill fw-semibold " href="login.html"
+                                        id="register">Register/Login</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+            <!-- Navbar ends -->
+        </div>
+        <!-- Header ends -->
+
+
+        <!-- Login window starts -->
+        <div class="row p-5 mt-4 mb-3 "
+            style="background-image: url('images/wave2.jpg'); background-repeat:no-repeat; background-size:cover;">
+            <div class="col-sm-5 p-3 ps-1">
+                <div class="row  ">
+                    <div class="col-md-9 mx-auto">
+                        <div class="card p-4 rounded-4 border-0"
+                            style="background-image: url('images/wave.jpg'); background-repeat:no-repeat; background-size:cover;">
+
+                            <form action="" method="post">
+                                <div class="text-center">
+                                    <img src="images/user.jpg" alt="" height="100%" width="100%" srcset=""
+                                        class="rounded-4">
+                                </div>
+                                <h2 class="text-center fw-normal my-2 py-2">Welcome User</h2>
+
+                                <!-- <div class="alert alert-danger" role="alert"></div> -->
+
+                                <div class="form-floating mt-2">
+                                    <select name="usertype" id="utype" class="form-select text-center fw-semibold"
+                                        required>
+                                        <option class="fw-semibold" value="">--Select Usertype --</option>
+                                        <option class="fw-semibold" value="patient">Patient</option>
+                                        <option class="fw-semibold" value="doctor">Doctor</option>
+                                        <option class="fw-semibold" value="admin">Admin</option>
+                                    </select>
+                                    <label for="utype" class="fw-semibold">
+                                        Select usertype
+                                    </label>
+                                </div>
+                                <div class="form-floating mt-2 fw-semibold">
+                                    <input type="text" name="userid" class="form-control" id="n"
+                                        placeholder="">
+                                    <label for="n">Enter user id</label>
+                                </div>
+                                <div class="form-floating mt-2 fw-semibold">
+                                    <input type="password" name="password" id="pass" class="form-control"
+                                        placeholder="Enter user password">
+                                    <label for="pass">Enter User Password</label>
+                                </div>
+                                <div class="form-floating mt-4 text-center ">
+                                    <input type="submit" value="Login"
+                                        class="w-100 btn btn-outline-primary fw-semibold">
+                                </div>
+                                <span  style="font-size: 80%;"><a href="register.html" class="text-dark" style="text-decoration: none;">new user? Click for Registration</a></span>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-7 p-5">
+                <h5 class="text-center" style="padding-top:50px; padding-right:20px;">Welcome to</h5>
+                <h3 class="mt-2 text-center fw-bold">MEDICARE - SMART HOSPITAL MANAGEMENT SYSTEM</h3>
+                <h5 class="text-center mt-1">We aim to provide the best healthcare <br>
+                    with the motto
+                </h5>
+                <h3 class="text-center"><b>"Connecting Technology with Health"</b></h3>
+
+                <h6 class="text-center text-secondary mt-4">This system is designed so that each unit
+
+                    will get the relevant information and features within a click.
+                    Thus making it easy and simpler for each unit to get access to every single thing of the Health
+                    Center.
+
+                </h6>
+
+
+            </div>
+
+        </div>
+        <!-- Register Window starts -->
+
+<!-- Register Window Starts -->
+ <div class="row">
+    <div class="col-sm-12">
+        <h5 class="text-center">Registration Form</h5>
+        <form action="">
+            <table>
+                <tr class="form-floating">
+                    <td>
+                        <label for="firstname">FirstName</label>
+                    <br>
+                    <input type="text" name="firstname" id="firstname" class="form-control" placeholder="Enter firstname">
+                    </td>
+                    <td>
+                        <label for="lastname">LastName</label>
+                    <br>
+                    <input type="text" name="lastname" id="lastname" class="form-control" placeholder="Enter lastname">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        
+                    </td>
+                </tr>
+            </table>
+            <div class="form-floating">
+                <label for="fname">First Name </label> <br>
+                <input type="text" name="fname" id="fname" class="form-control">
+            </div>
+        </form>
+        
+    </div>
+ </div>
+<!-- Register Window Ends -->
+
+        <!-- About us section ends -->
+
+
+        <!-- footer starts -->
+        <div class="row  p-4 pt-0 py-0  text-light" id="footer">
+            <div class="col-sm-12 px-4 py-1">
+                <div class="row  p-4 py-2 pt-4">
+                    <div class="col-sm-2">
+                        <h6 class="fw-bold">Quick Links</h6>
+                        <ul class="list-unstyled mt-4" style="font-size: 12px; line-height:25px;">
+                            <li><a href="home.html" class="text-light">> Medicare</a></li>
+                            <li>> Patient/Doctor Portal</li>
+                            <li>> Ciculars & Notice</li>
+                            <li>> New Patient Registration</li>
+                            <li>> E-Tests</li>
+                            <li>> Medical Certificate</li>
+                        </ul>
+                    </div>
+                    <div class="col-sm-2">
+                        <h6 class="fw-bold">Important link</h6>
+                        <ul class="list-unstyled mt-4" style="font-size: 12px; line-height:25px;">
+                            <li>> Facilities</li>
+                            <li>> Doctor's list</li>
+                            <li>> Pay Fee Online</li>
+                            <li>> Mandatory Public Disclosure</li>
+                        </ul>
+                    </div>
+                    <div class="col-sm-4  text-center">
+                        <h6 class="fw-bold">SOCIAL</h6>
+                        <h5 class="fw-bold mt-4 mb-0">MEDICARE <br>HEALTH CENTER</h5>
+                        <h6 style="font-size: 15px;"> BHAUTI-NAGAR, KANPUR</h6>
+                        <p style="font-size: 11.5px;">Medicare Helathcare , Kanpur, is a smart hospital management
+                            system that aims to meet the problems faced by an individual for a hospital appointment
+                            along with poviding better services.
+                            It is a platform to unite patient and doctors.
+                        </p>
+                        <div class="row mt-2">
+                            <div class="col-sm-10 mx-auto">
+                                <a href="#" class="btn bg-white fw-bold" style="border-radius:50%; color:black;"> <i
+                                        class="fa-brands fa-facebook"></i></a>
+                                <a href="#" class="btn bg-white fw-bold" style="border-radius:50%; color:black;"> <i
+                                        class="fa-brands fa-instagram"></i></a>
+                                <a href="#" class="btn bg-white fw-bold" style="border-radius:50%; color:black;"> <i
+                                        class="fa-brands fa-spotify"></i></a>
+                                <a href="#" class="btn bg-white fw-bold" style="border-radius:50%; color:black;"> <i
+                                        class="fa-brands fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-2 text-end">
+                        <h6 class="fw-bold">Contact Us</h6>
+                        <div class="row ">
+                            <div class="col-sm-12">
+                                <p class="mt-4 mb-0" style="font-size: 11px;"><span style="font-size: 12px;"
+                                        class="fw-bold me-1">Address</span>
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <br>Sector-14-C, random_nagar, Kanpur - 20xxxx
+                                </p>
+                            </div>
+                        </div>
+                        <div class="row  mt-1">
+                            <div class="col-sm-12">
+                                <p class="mb-0" style="font-size: 11px;"><span style="font-size: 12px;"
+                                        class="fw-bold me-1">EMAIL</span>
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <br>
+                                    medicare_health.co.in
+                                </p>
+
+                            </div>
+                        </div>
+                        <div class="row  mt-1">
+                            <div class="col-sm-12">
+                                <p class="mb-0" style="font-size: 11px;"><span style="font-size: 12px;"
+                                        class="fw-bold me-1">PHONE</span>
+                                    <i class="fa-solid fa-mobile-retro"></i>
+                                    <br>
+                                    +91 0485698747
+                                    <br>
+                                    +91 0485698746
+                                </p>
+                            </div>
+                            <div class="col-sm-1">
+
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="col-sm-2 text-end px-4">
+                        <h6 class="fw-bold">For Admission</h6>
+                        <a href="#" class="mt-4 btn border border-1 border-white text-white text-start  w-100"
+                            style="font-size:12px;" title="medicare@gmail.co.in">Contact us</a>
+                        <a href="#" class="mt-2 btn border border-1 border-white text-white text-start  w-100"
+                            style="font-size:12px;" title="+91 0485698747">Number</a>
+                        <a href="#" class="mt-2 btn border border-1 border-white text-white text-start  w-100"
+                            style="font-size:12px;">Maps & Direction</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- footer ends -->
+
+        <!-- Copyright starts -->
+        <div class="row" id="copyright">
+            <div class="col-md-12 text-center p-3 fw-bold" style="background-color:#02113d;">
+                <span class="text-white">© 2025 Copyright:</span>
+                <a class="text-white fw-bold" title="Sakshi , Sanjeevani , Shivani , Sheetal , Rajendra"
+                    href="#">Group_12</a>
+            </div>
+        </div>
+        <!-- Copyright ends -->
+
+    </div>
+    <!-- Body ends -->
+
+
+</body>
+
+</html>

@@ -1,0 +1,112 @@
+#header {
+    background-image: linear-gradient(to right, rgb(247, 247, 247), rgb(0, 68, 255));
+
+    z-index: 4;
+    position:sticky;
+    top: 0px;
+}
+
+#headerText {
+    height: min-content;
+    /* color: ; */
+    font-family: "Libre Baskerville", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+#logo {
+    box-shadow: 2px 2px rgba(159, 212, 255, 0.753);
+}
+
+#register {
+    background-color: rgba(131, 240, 131, 0.795);
+    color: black;
+}
+
+#register:hover {
+    color: white;
+    background-image: linear-gradient(to right, rgb(228, 98, 98), rgb(62, 236, 62));
+    transition: 1.5s;
+}
+
+.navbarNavul {
+    font-size: 16px;
+    background-color: rgba(182, 240, 237, 0.863);
+    border-radius: 5%;
+}
+
+
+.navbarNavul:hover {
+    background-color: aquamarine;
+    border-radius: 10%;
+    transition: 0.8s;
+}
+
+.zs:hover i {
+    zoom: 130%;
+    margin-left: -3px;
+}
+
+.zs:hover a {
+    color: yellow;
+}
+
+#copyright {
+    height: 20px;
+    background-color: rgba(255, 255, 255, 0.747);
+    width: auto;
+    /* style="height: 20px; width: auto; background-color: rgba(255, 255, 255, 0.747);" */
+}
+
+#rpj {
+    background-image: url("../images/med_tech.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.card_img {
+    border-radius: 0px 0px 50px 50px;
+
+}
+
+#footer {
+    /* background-image: linear-gradient(to right ,rgba(85, 0, 223, 0.993),rgb(61, 59, 204)); */
+    background-color: #161D6F;
+}
+
+#footer a {
+    text-decoration: none;
+}
+
+#footer_para {
+    font-size: 16px;
+}
+
+
+/* Font Family */
+.londrina-outline-regular {
+    font-family: "Londrina Outline", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#feedtext {
+    font-family: "Londrina Outline", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(1, 1, 99);
+}
+
+#headAboutUs{
+    font-family: "Londrina Outline", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    background-image: linear-gradient(to right,rgb(224, 207, 207),rgb(79, 87, 199));
+    /* background-image: url('../images/aboutusback.jpeg'); */
+    /* background-repeat: no-repeat; */
+    /* background-size: 100%; */
+}
+
+/* #navbar{  */
+/* Style for navbar */
+/* position: sticky;  */

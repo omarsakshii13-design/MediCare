@@ -1,0 +1,272 @@
+<!-- Feedback Form -->
+
+<!-- Login page -->
+
+<!-- This is the index page. -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+
+    <!-- Linking font-awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <script src="js/script.js"></script>
+    <script src="js/bootstrap.bundle.js"></script>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container-fluid">
+        <!-- Header stars -->
+        <div class="row" id="header">
+            <div class="col-md-6 ">
+                <div class="row">
+                    <div class="col-sm-5">
+                        <img class="m-2 p-0" src="images/medicare-removebg-preview-neew.png" alt="" srcset=""
+                            height="min-content" width="max-content" id="logo">
+
+                    </div>
+                    <div class="col-sm-7 text-center my-auto fw-bold fs-3 ">
+                        <span id="headerText" style="width:fit-content;">
+                            MEDICARE : <br> SMART HOSPITAL
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!--Nav bar begins  -->
+            <div class="col-md-6 p-0 border-start border-success border-2 ">
+                <br>
+                <nav class="navbar navbar-expand-lg ">
+                    <div class="container-fluid" id="nav">
+                        <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                            aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNav">
+                            <ul class="navbar-nav" style="align-items: center; background-color:unset;">
+                                <li class="nav-item navbarNavul">
+                                    <a class="nav-link active fw-bold   " aria-current="page" href="home.html">Home</a>
+                                </li>
+                                <li class="nav-item ms-1 navbarNavul ">
+                                    <a class="nav-link fw-semibold " aria-current="page" href="#">Book Appointment</a>
+                                </li>
+                                <li class="nav-item ms-1 navbarNavul">
+                                    <a class="nav-link fw-semibold active" href="aboutUs.html">About us</a>
+                                </li>
+                                <li class="nav-item ms-1 navbarNavul">
+                                    <a class="nav-link fw-semibold" href="feedback.html">Feedback</a>
+                                </li>
+                                <li class="nav-item ms-1">
+                                    <a class="nav-link rounded-pill fw-semibold " href="login.html"
+                                        id="register">Register/Login</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+            <!-- Navbar ends -->
+        </div>
+        <!-- Header ends -->
+
+        <!-- Feedback form starts starts -->
+        <div class="row">
+            <div class="col-sm-12 py-4">
+                <div class="row">
+                    <h3 class="text-center fw-semibold" id="feedtext">Feedback Form</h3>
+                    <div class="col-sm-7" id="feedback">
+
+                        <table class="mx-auto  " style="width:90%;">
+                            <form action="" method="get">
+                                <tr class="fw-semibold mt-3">
+                                    <td><label for="name">Full-name : </label></td>
+                                    <td><input type="text" name="name" id="name" class=" form-control mt-2"
+                                            placeholder="Enter Full Name" required></td>
+                                </tr>
+                                <tr class="fw-semibold mt-3">
+                                    <td><label for="age">Age : </label></td>
+                                    <td><input type="number" name="age" id="age" class=" form-control mt-2"
+                                            placeholder="Enter age " required></td>
+                                </tr>
+                                <tr class="fw-semibold mt-3">
+                                    <td><label for="gender">Gender : </label></td>
+                                    <td><input type="radio" name="gender" id="gender" class=" mt-2" value="Male">
+                                        Male
+                                        <input type="radio" name="gender" id="gender" class=" mt-2" value="Female">
+                                        Female
+                                        <input type="radio" name="gender" id="gender" class=" mt-2" value="Others">
+                                        Others
+                                    </td>
+                                </tr>
+                                <tr class="fw-semibold mt-3">
+                                    <td><label for="feed">Enter your feedback : </label></td>
+                                    <td><select name="feed" id="feed"
+                                            class="form-control  mt-2 text-center fw-semibold" required>
+                                            <option value="">--Select--</option>
+                                            <option value="">Friends</option>
+                                            <option value="">Social</option>
+                                            <option value="">Others</option>
+                                        </select>
+                                    </td>
+                                </tr>
+                                <tr class="fw-semibold mt-3">
+                                    <td><label for="feed">Enter your feedback : </label></td>
+                                    <td><textarea name="feed" id="feed" class="form-control mt-2"></textarea></td>
+                                </tr>
+                                <tr class="fw-semibold mt-3">
+                                    <td><label for="contact">Contact No. : </label></td>
+                                    <td>
+                                        <input type="number" name="contact" id="contact" class="form-control mt-2 ">
+                                    </td>
+                                </tr>
+                                <tr class="fw-semibold mt-2 ms-3">
+                                    <td colspan="2" class="mx-auto">
+                                        <center> <input type="submit" value="Submit" class="btn btn-success mt-2">
+                                        </center>
+                                    </td>
+                                </tr>
+                            </form>
+                        </table>
+                    </div>
+                    <div class="col-sm-5 border-start border-2 border-primary">
+                        <img src="images/feedback.jpeg" class="h-100 w-100 p-4" alt="" style="width: fit-content;">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Feedback form ends -->
+
+
+
+        <!-- footer starts -->
+        <div class="row  p-4 pt-0 py-0  text-light" id="footer">
+            <div class="col-sm-12 px-4 py-1">
+                <div class="row  p-4 py-2 pt-4">
+                    <div class="col-sm-2">
+                        <h6 class="fw-bold">Quick Links</h6>
+                        <ul class="list-unstyled mt-4" style="font-size: 12px; line-height:25px;">
+                            <li><a href="home.html" class="text-light">> Medicare</a></li>
+                            <li>> Patient/Doctor Portal</li>
+                            <li>> Ciculars & Notice</li>
+                            <li>> New Patient Registration</li>
+                            <li>> E-Tests</li>
+                            <li>> Medical Certificate</li>
+                        </ul>
+                    </div>
+                    <div class="col-sm-2">
+                        <h6 class="fw-bold">Important link</h6>
+                        <ul class="list-unstyled mt-4" style="font-size: 12px; line-height:25px;">
+                            <li>> Facilities</li>
+                            <li>> Doctor's list</li>
+                            <li>> Pay Fee Online</li>
+                            <li>> Mandatory Public Disclosure</li>
+                        </ul>
+                    </div>
+                    <div class="col-sm-4  text-center">
+                        <h6 class="fw-bold">SOCIAL</h6>
+                        <h5 class="fw-bold mt-4 mb-0">MEDICARE <br>HEALTH CENTER</h5>
+                        <h6 style="font-size: 15px;"> BHAUTI-NAGAR, KANPUR</h6>
+                        <p style="font-size: 11.5px;">Medicare Helathcare , Kanpur, is a smart hospital management
+                            system that aims to meet the problems faced by an individual for a hospital appointment
+                            along with poviding better services.
+                            It is a platform to unite patient and doctors.
+                        </p>
+                        <div class="row mt-2">
+                            <div class="col-sm-10 mx-auto">
+                                <a href="#" class="btn bg-white fw-bold" style="border-radius:50%; color:black;"> <i
+                                        class="fa-brands fa-facebook"></i></a>
+                                <a href="#" class="btn bg-white fw-bold" style="border-radius:50%; color:black;"> <i
+                                        class="fa-brands fa-instagram"></i></a>
+                                <a href="#" class="btn bg-white fw-bold" style="border-radius:50%; color:black;"> <i
+                                        class="fa-brands fa-spotify"></i></a>
+                                <a href="#" class="btn bg-white fw-bold" style="border-radius:50%; color:black;"> <i
+                                        class="fa-brands fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-2 text-end">
+                        <h6 class="fw-bold">Contact Us</h6>
+                        <div class="row ">
+                            <div class="col-sm-12">
+                                <p class="mt-4 mb-0" style="font-size: 11px;"><span style="font-size: 12px;"
+                                        class="fw-bold me-1">Address</span>
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <br>Sector-14-C, random_nagar, Kanpur - 20xxxx
+                                </p>
+                            </div>
+                        </div>
+                        <div class="row  mt-1">
+                            <div class="col-sm-12">
+                                <p class="mb-0" style="font-size: 11px;"><span style="font-size: 12px;"
+                                        class="fw-bold me-1">EMAIL</span>
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <br>
+                                    medicare_health.co.in
+                                </p>
+
+                            </div>
+                        </div>
+                        <div class="row  mt-1">
+                            <div class="col-sm-12">
+                                <p class="mb-0" style="font-size: 11px;"><span style="font-size: 12px;"
+                                        class="fw-bold me-1">PHONE</span>
+                                    <i class="fa-solid fa-mobile-retro"></i>
+                                    <br>
+                                    +91 0485698747
+                                    <br>
+                                    +91 0485698746
+                                </p>
+                            </div>
+                            <div class="col-sm-1">
+
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="col-sm-2 text-end px-4">
+                        <h6 class="fw-bold">For Admission</h6>
+                        <a href="#" class="mt-4 btn border border-1 border-white text-white text-start  w-100"
+                            style="font-size:12px;" title="medicare@gmail.co.in">Contact us</a>
+                        <a href="#" class="mt-2 btn border border-1 border-white text-white text-start  w-100"
+                            style="font-size:12px;" title="+91 0485698747">Number</a>
+                        <a href="#" class="mt-2 btn border border-1 border-white text-white text-start  w-100"
+                            style="font-size:12px;">Maps & Direction</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- footer ends -->
+
+        <!-- Copyright starts -->
+        <div class="row" id="copyright">
+            <div class="col-md-12 text-center p-3 fw-bold" style="background-color:#02113d;">
+                <span class="text-white">© 2025 Copyright:</span>
+                <a class="text-white fw-bold" title="Sakshi , Sanjeevani , Shivani , Sheetal , Rajendra"
+                    href="#">Group_12</a>
+            </div>
+        </div>
+        <!-- Copyright ends -->
+
+    </div>
+    <!-- Body ends -->
+
+
+</body>
+
+</html>
